@@ -15,7 +15,10 @@
       "moved": 0,
       "description": "Gestandaardiseerde abstractielaag voor LLM-integratie binnen het Spring Boot-ecosysteem, met ondersteuning voor RAG, tool calling en structured output.",
       "standpoint": "Onze standaardkeuze voor JVM-teams die AI-functionaliteit rechtstreeks en onderhoudbaar willen integreren in bestaande enterprise backend-landschappen.",
-      "units": ["ai", "software"]
+      "units": [
+        "ai",
+        "software"
+      ]
     },
     {
       "label": "FastAPI",
@@ -24,7 +27,10 @@
       "moved": 0,
       "description": "High-performance Python webframework voor het bouwen van asynchrone API's met automatische OpenAPI-documentatie en Pydantic-datavalidatie.",
       "standpoint": "Het standaard framework binnen onze AI- en Data-opdrachten voor het in productie brengen van inference-endpoints, RAG-services en agent-backends.",
-      "units": ["ai", "software"]
+      "units": [
+        "ai",
+        "software"
+      ]
     },
     {
       "label": "Python",
@@ -33,7 +39,11 @@
       "moved": 0,
       "description": "De dominante programmeertaal voor AI-engineering, machine learning en data-intensieve applicaties.",
       "standpoint": "Onze eerste keuze voor vrijwel elk AI-traject, van snelle validatie tot bedrijfskritische productieworkloads op het snijvlak met Data en Software Engineering.",
-      "units": ["ai", "data", "software"]
+      "units": [
+        "ai",
+        "data",
+        "software"
+      ]
     },
     {
       "label": "LangGraph",
@@ -42,7 +52,10 @@
       "moved": 0,
       "description": "Orchestratie-framework om meerstaps AI-agent workflows te modelleren als stateful grafen met cycli, vertakkingen en expliciete statusovergangen.",
       "standpoint": "Biedt veel meer deterministische controle, foutafhandeling en human-in-the-loop ondersteuning dan vrije ketens; gericht inzetten bij complexe agent-workflows.",
-      "units": ["ai", "software"]
+      "units": [
+        "ai",
+        "software"
+      ]
     },
     {
       "label": "DeepEval",
@@ -51,7 +64,10 @@
       "moved": 0,
       "description": "Open-source evaluatieframework voor het geautomatiseerd testen van LLM-outputs op onder meer brongetrouwheid, relevantie en hallucinaties.",
       "standpoint": "Cruciaal voor Production AI: wij behandelen AI-evaluaties als unit- en integratietests in de CI/CD-pipeline voordat een model- of promptwijziging live gaat.",
-      "units": ["ai", "software"]
+      "units": [
+        "ai",
+        "software"
+      ]
     },
     {
       "label": "LiteLLM",
@@ -60,7 +76,11 @@
       "moved": 0,
       "description": "Uniforme gateway en SDK die één gestandaardiseerde interface biedt naar meer dan honderd LLM-providers, inclusief fallback-routing en kostenregistratie.",
       "standpoint": "Maakt onze futureproof-toets ('overleeft dit een modelwissel?') technisch waar: voorkomt model lock-in en geeft direct grip op tokenverbruik per team of toepassing.",
-      "units": ["ai", "cloud", "software"]
+      "units": [
+        "ai",
+        "cloud",
+        "software"
+      ]
     },
     {
       "label": "Azure OpenAI",
@@ -69,7 +89,10 @@
       "moved": 0,
       "description": "Beheerde enterprise-dienst op Microsoft Azure voor toegang tot frontier taal- en embeddingmodellen binnen de eigen cloud- en securitygrenzen.",
       "standpoint": "Onze meest ingezette standaard voor Production AI bij Nederlandse enterprise- en overheidsklanten dankzij Entra ID-integratie, Europese data-residentie en compliance-waarborgen.",
-      "units": ["ai", "cloud"]
+      "units": [
+        "ai",
+        "cloud"
+      ]
     },
     {
       "label": "pgvector",
@@ -78,7 +101,11 @@
       "moved": 2,
       "description": "Open-source extensie voor PostgreSQL waarmee vector-embeddings direct naast relationele bedrijfsdata kunnen worden opgeslagen en doorzocht.",
       "standpoint": "Onze standaardkeuze voor RAG wanneer PostgreSQL al in het landschap staat: houdt de architectuur eenvoudig, transactioneel consistent en beheersbaar zonder aparte vector-database.",
-      "units": ["ai", "data", "software"]
+      "units": [
+        "ai",
+        "data",
+        "software"
+      ]
     },
     {
       "label": "Vertex AI",
@@ -87,7 +114,11 @@
       "moved": 0,
       "description": "Het geünificeerde AI- en MLOps-platform van Google Cloud met toegang tot Gemini-modellen, modelgardens en beheerde pipelines.",
       "standpoint": "Onze aanbevolen keuze voor klanten die al op Google Cloud en BigQuery standaardiseren, met sterke integratie tussen data-engineering en AI.",
-      "units": ["ai", "cloud", "data"]
+      "units": [
+        "ai",
+        "cloud",
+        "data"
+      ]
     },
     {
       "label": "Langfuse",
@@ -96,7 +127,10 @@
       "moved": 0,
       "description": "Open-source platform voor LLM-observability, gedetailleerde call-tracing, promptversiebeheer en productie-evaluaties.",
       "standpoint": "Onmisbaar voor LLMOps en Digital Trust: maakt inzichtelijk welk model met welke context en tegen welke kosten tot een antwoord is gekomen.",
-      "units": ["ai", "software"]
+      "units": [
+        "ai",
+        "software"
+      ]
     },
     {
       "label": "GitHub Copilot",
@@ -105,7 +139,10 @@
       "moved": 0,
       "description": "AI-codeerassistent met brede IDE-integratie en enterprise-beheer voor code-aanvulling, refactoring en testgeneratie.",
       "standpoint": "Standaard hulpmiddel in onze ontwikkelworkflows dankzij volwassen enterprise-governance en naadloze aansluiting op bestaande GitHub-omgevingen bij klanten.",
-      "units": ["ai", "software"]
+      "units": [
+        "ai",
+        "software"
+      ]
     },
     {
       "label": "Claude Code",
@@ -114,7 +151,10 @@
       "moved": 0,
       "description": "Agentic ontwikkeltool die via de terminal complexe taken over meerdere bestanden uitvoert met begrip van de volledige codebase, tests en git-historie.",
       "standpoint": "Onze standaardkeuze voor agentic software-engineering: versnelt analyse, refactoring en testopbouw aanzienlijk wanneer een senior engineer de architectuur en verificatie stuurt.",
-      "units": ["ai", "software"]
+      "units": [
+        "ai",
+        "software"
+      ]
     },
     {
       "label": "Cursor",
@@ -123,7 +163,10 @@
       "moved": -1,
       "description": "AI-native ontwikkelomgeving (gebaseerd op VS Code) met diepe integratie voor multi-file codegeneratie en contextbewuste chat.",
       "standpoint": "Sterke developer experience voor teams die een visuele AI-IDE verkiezen, maar bij enterprise-klanten bewust afwegen tegen het standaardiseren op IDE-onafhankelijke tools zoals Claude Code en Copilot.",
-      "units": ["ai", "software"]
+      "units": [
+        "ai",
+        "software"
+      ]
     },
     {
       "label": "Promptfoo",
@@ -132,7 +175,11 @@
       "moved": 2,
       "description": "Open-source CLI en testframework voor het systematisch evalueren van prompts en het uitvoeren van geautomatiseerde AI red teaming en kwetsbaarhedenscans.",
       "standpoint": "Brengt ons snijvlak van AI Engineering en Security in de praktijk: maakt het testen op prompt injection, PII-lekken en ongewenst gedrag onderdeel van de ontwikkelstraat.",
-      "units": ["ai", "security", "software"]
+      "units": [
+        "ai",
+        "security",
+        "software"
+      ]
     },
     {
       "label": "Context Engineering",
@@ -141,7 +188,11 @@
       "moved": 0,
       "description": "Het systematisch ontwerpen, filteren en verrijken van de informatie, domeinregels, RAG-resultaten en tooldefinities die een LLM krijgt aangeboden.",
       "standpoint": "Het fundament onder onze pijler Cognitive Architecture: de kwaliteit en betrouwbaarheid van een AI-systeem worden veel sterker bepaald door de aangeleverde context dan door het gekozen model.",
-      "units": ["ai", "data", "software"]
+      "units": [
+        "ai",
+        "data",
+        "software"
+      ]
     },
     {
       "label": "Structured Output from LLMs",
@@ -150,7 +201,10 @@
       "moved": 0,
       "description": "Techniek waarbij taalmodellen gedwongen worden te antwoorden volgens een strikt gedefinieerd datamodel (zoals JSON Schema of Pydantic).",
       "standpoint": "Verplichte standaard voor elke Production AI-koppeling met bestaande bedrijfssoftware: maakt modeluitvoer deterministisch parseerbaar en valideerbaar.",
-      "units": ["ai", "software"]
+      "units": [
+        "ai",
+        "software"
+      ]
     },
     {
       "label": "Hybrid Search & Reranking",
@@ -159,7 +213,10 @@
       "moved": 2,
       "description": "Retrieval-patroon dat semantisch zoeken op embeddings combineert met exacte zoektermen (BM25) en een cross-encoder reranker voor relevantiesortering.",
       "standpoint": "Onze standaardaanpak voor enterprise-RAG: alleen vector search mist regelmatig exacte productcodes, wetsartikelen of vakjargon die in bedrijfscontext cruciaal zijn.",
-      "units": ["ai", "data"]
+      "units": [
+        "ai",
+        "data"
+      ]
     },
     {
       "label": "Gecontroleerde Agentic Workflows",
@@ -168,7 +225,11 @@
       "moved": 2,
       "description": "Architectuurpatroon waarbij AI-agents afgebakende taken uitvoeren binnen een georkestreerd proces, met expliciete rechten, logging en menselijke escalatie.",
       "standpoint": "De kern van onze visie op Trusted Autonomy: begin met gecontroleerde agents binnen heldere mandaten en bouw menselijke goedkeuring in voor elke actie met bedrijfs- of klantimpact.",
-      "units": ["ai", "software", "security"]
+      "units": [
+        "ai",
+        "software",
+        "security"
+      ]
     },
     {
       "label": "LLM Guardrails",
@@ -177,7 +238,10 @@
       "moved": 2,
       "description": "Beveiligings- en validatieschillen die zowel inkomende prompts als uitgaande modelantwoorden in real-time controleren op beleid, veiligheid en feitelijkheid.",
       "standpoint": "Noodzakelijke beschermingslaag voor bedrijfskritische AI om prompt injection af te vangen, gevoelige data te maskeren en te borgen dat een systeem binnen zijn mandaat blijft.",
-      "units": ["ai", "security"]
+      "units": [
+        "ai",
+        "security"
+      ]
     },
     {
       "label": "GraphRAG & Knowledge Graphs",
@@ -186,7 +250,10 @@
       "moved": 2,
       "description": "Retrieval-architectuur die ongestructureerde tekst-embeddings verbindt met expliciete relaties en entiteiten in een kennisgraaf.",
       "standpoint": "Strategische verkenning binnen Cognitive Architecture voor complexe domeinvraagstukken waarin gewone RAG tekortschiet omdat de samenhang tussen bedrijfsregels en dossiers bepalend is.",
-      "units": ["ai", "data"]
+      "units": [
+        "ai",
+        "data"
+      ]
     },
     {
       "label": "Small & Domain-Specific Language Models",
@@ -195,7 +262,10 @@
       "moved": 2,
       "description": "Compacte of op een specifiek vakgebied getrainde taalmodellen die met een fractie van de rekenkracht specifieke classificatie-, extractie- of redeneertaken uitvoeren.",
       "standpoint": "Actief verkennen als antwoord op stijgende inference-kosten en eisen rond datasoevereiniteit: voor veel afgebakende productietaken is een zwaar frontier-model onnodig duur en traag.",
-      "units": ["ai", "cloud"]
+      "units": [
+        "ai",
+        "cloud"
+      ]
     },
     {
       "label": "MCP by Default",
@@ -204,7 +274,11 @@
       "moved": 0,
       "description": "Het zonder voorafgaande afweging inzetten van het Model Context Protocol (MCP) voor elke koppeling tussen een taalmodel en achterliggende systemen.",
       "standpoint": "MCP is waardevol voor herbruikbare multi-agent integraties, maar als blinde standaard introduceert het onnodige complexiteit én een nieuw aanvalsoppervlak waar een directe API-call of tool-functie volstaat.",
-      "units": ["ai", "software", "security"]
+      "units": [
+        "ai",
+        "software",
+        "security"
+      ]
     },
     {
       "label": "Coding Agent Swarms",
@@ -213,7 +287,10 @@
       "moved": 0,
       "description": "Het gelijktijdig en onafhankelijk laten werken van meerdere autonome coding-agents op dezelfde codebase.",
       "standpoint": "Leidt in de praktijk tot merge-conflicten, architectuurvervuiling en onbeheersbare reviewlast (cognitive debt); één goed aangestuurde agent onder regie van een ervaren engineer werkt aantoonbaar beter.",
-      "units": ["ai", "software"]
+      "units": [
+        "ai",
+        "software"
+      ]
     },
     {
       "label": "Agent Instruction Bloat",
@@ -222,7 +299,10 @@
       "moved": 0,
       "description": "Het ongecontroleerd laten uitdijen van systeempompts en agent-instructiebestanden met uitzonderingen en tegenstrijdige regels.",
       "standpoint": "Veroorzaakt onvoorspelbaar agent-gedrag en verspilt kostbare contextruimte; behandel agent-instructies als productiecode die modulair wordt opgebouwd, getest en regelmatig gesnoeid.",
-      "units": ["ai", "software"]
+      "units": [
+        "ai",
+        "software"
+      ]
     },
     {
       "label": "Autonome Agents zonder Governance",
@@ -231,7 +311,10 @@
       "moved": 2,
       "description": "Het in productie nemen van zelfstandig handelende AI-agents met schrijfrechten op bedrijfssystemen zonder mandaatgrenzen, onveranderbare logging of directe uitschakelmogelijkheid.",
       "standpoint": "Autonomie zonder aantoonbare beheersing is een onaanvaardbaar bedrijfs- en compliancerisico; wij bouwen geen agentic systemen zonder containment governance, menselijke escalatie en kill switch.",
-      "units": ["ai", "security"]
+      "units": [
+        "ai",
+        "security"
+      ]
     },
     {
       "label": "GitHub Copilot Fusion",
@@ -240,7 +323,21 @@
       "moved": 2,
       "description": "GitHub Copilot Fusion routeert prompts tijdens runtime naar modellen en uitvoeringspatronen zoals single, cascade en critique.",
       "standpoint": "TODO: unit owner moet standpunt formuleren over bestuurbaarheid, transparantie en kosten naast de bestaande GitHub Copilot-entry.",
-      "units": ["ai", "software"]
+      "units": [
+        "ai",
+        "software"
+      ]
+    },
+    {
+      "label": "Amazon Bedrock AgentCore",
+      "quadrant": "Platforms",
+      "ring": "Assess",
+      "moved": 2,
+      "description": "Amazon Bedrock AgentCore is een beheerde runtime- en ontwikkelomgeving voor AI-agents op AWS, met voorzieningen voor uitvoering en toolintegratie.",
+      "standpoint": "De recente uitbreidingen rechtvaardigen een beperkte verkenning van isolatie, rechten en toolgrenzen. Dit is een marktgerichte Assess-plaatsing; er is geen bewijs van FreshMinds- of klantervaring.",
+      "units": [
+        "ai"
+      ]
     }
   ]
 }
