@@ -15,8 +15,14 @@
       "moved": 0,
       "description": "Systeemprogrammeertaal die geheugen- en gelijktijdigheidsfouten voorkomt via een strikt ownership- en borrowing-model tijdens compilatie.",
       "standpoint": "Verken de inzet voor beveiligings- en prestatiekritieke componenten, met blijvende aandacht voor supply-chain-afhankelijkheden en het beperken van unsafe-blokken.",
-      "units": ["security", "software"],
-      "tags": ["memory-safety", "secure-development"],
+      "units": [
+        "security",
+        "software"
+      ],
+      "tags": [
+        "memory-safety",
+        "secure-development"
+      ],
       "link": "https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html"
     },
     {
@@ -26,8 +32,15 @@
       "moved": 0,
       "description": "Beveiligingsframework voor authenticatie, fijnmazige autorisatie en aanvalsbescherming binnen Java- en Kotlin-applicaties op Spring Boot.",
       "standpoint": "Breng op het snijvlak met Software Engineering één uniforme set van veilige standaardconfiguraties, method-level autorisatie en geautomatiseerde securitytests in kaart.",
-      "units": ["security", "software"],
-      "tags": ["application-security", "jvm", "identity"],
+      "units": [
+        "security",
+        "software"
+      ],
+      "tags": [
+        "application-security",
+        "jvm",
+        "identity"
+      ],
       "link": "https://spring.io/projects/spring-security/"
     },
     {
@@ -37,8 +50,15 @@
       "moved": 0,
       "description": "Identiteits- en authenticatieframework voor .NET-applicaties met ingebouwde ondersteuning voor tweefactorauthenticatie en WebAuthn/passkeys.",
       "standpoint": "Toets binnen onze .NET-projecten wanneer lokaal accountbeheer passend is en waar delegatie naar een centrale enterprise identityprovider (zoals Entra ID of Keycloak) de voorkeur verdient.",
-      "units": ["security", "software"],
-      "tags": ["application-security", "dotnet", "identity"],
+      "units": [
+        "security",
+        "software"
+      ],
+      "tags": [
+        "application-security",
+        "dotnet",
+        "identity"
+      ],
       "link": "https://learn.microsoft.com/en-us/aspnet/core/security/authentication/passkeys/?view=aspnetcore-10.0"
     },
     {
@@ -48,8 +68,16 @@
       "moved": 1,
       "description": "Cloud-gebaseerd identity- en access-managementplatform van Microsoft voor centrale authenticatie, Conditional Access en identiteitsfederatie via OIDC en SAML.",
       "standpoint": "Onze standaardkeuze voor enterprise identity governance in Azure- en hybride klantlandschappen, inclusief het beheren van workload- en agent-identiteiten.",
-      "units": ["security", "cloud", "ai"],
-      "tags": ["identity", "azure", "access-management"],
+      "units": [
+        "security",
+        "cloud",
+        "ai"
+      ],
+      "tags": [
+        "identity",
+        "azure",
+        "access-management"
+      ],
       "link": "https://learn.microsoft.com/en-us/entra/fundamentals/what-is-entra"
     },
     {
@@ -59,8 +87,16 @@
       "moved": 1,
       "description": "Beheerde clouddienst op Azure voor het veilig opslaan, roteren en auditbaar ontsluiten van cryptografische sleutels, certificaten en applicatiesecrets.",
       "standpoint": "Onze standaardkeuze voor secrets- en sleutelbeheer in Azure-trajecten, bij voorkeur gekoppeld via Managed Identities zodat er geen wachtwoorden of sleutels in configuratiebestanden staan.",
-      "units": ["security", "cloud", "software"],
-      "tags": ["secrets-management", "azure", "cryptography"],
+      "units": [
+        "security",
+        "cloud",
+        "software"
+      ],
+      "tags": [
+        "secrets-management",
+        "azure",
+        "cryptography"
+      ],
       "link": "https://learn.microsoft.com/en-us/azure/key-vault/general/overview"
     },
     {
@@ -70,8 +106,16 @@
       "moved": 0,
       "description": "Open-source identity- en access-managementplatform met volledige ondersteuning voor OpenID Connect, OAuth 2.0 en SAML 2.0.",
       "standpoint": "Relevant als cloud-onafhankelijk en digitaal soeverein alternatief voor beheerde identityproviders; weeg daarbij de operationele last van eigen beheer, patching en high-availability scherp af.",
-      "units": ["security", "software", "cloud"],
-      "tags": ["identity", "open-source", "access-management"],
+      "units": [
+        "security",
+        "software",
+        "cloud"
+      ],
+      "tags": [
+        "identity",
+        "open-source",
+        "access-management"
+      ],
       "link": "https://www.keycloak.org/securing-apps/overview"
     },
     {
@@ -81,8 +125,15 @@
       "moved": 0,
       "description": "Platform voor continue statische codeanalyse (SAST), codekwaliteit en het opsporen van security hotspots in de CI/CD-pipeline.",
       "standpoint": "Standaard kwaliteits- en beveiligingsgate in onze ontwikkelstraten; combineer automatische detectie altijd met inhoudelijke review van security hotspots.",
-      "units": ["security", "software"],
-      "tags": ["application-security", "sast", "devsecops"],
+      "units": [
+        "security",
+        "software"
+      ],
+      "tags": [
+        "application-security",
+        "sast",
+        "devsecops"
+      ],
       "link": "https://docs.sonarsource.com/sonarqube-server/quality-standards-administration/managing-rules/security-related-rules"
     },
     {
@@ -92,8 +143,16 @@
       "moved": 0,
       "description": "Open-source beveiligingsscanner voor het detecteren van CVE-kwetsbaarheden, gelekte secrets, IaC-fouten en het genereren van SBOM's in containers en code-repositories.",
       "standpoint": "Snel en laagdrempelig te integreren in elke buildstraat op het snijvlak van Security, Cloud en Software Engineering om kwetsbare images vroeg tegen te houden.",
-      "units": ["security", "cloud", "software"],
-      "tags": ["vulnerability-management", "containers", "devsecops"],
+      "units": [
+        "security",
+        "cloud",
+        "software"
+      ],
+      "tags": [
+        "vulnerability-management",
+        "containers",
+        "devsecops"
+      ],
       "link": "https://trivy.dev/docs/latest/getting-started/"
     },
     {
@@ -103,8 +162,15 @@
       "moved": 0,
       "description": "Statische policy-as-code analysetool voor het controleren van Terraform-, CloudFormation- en Kubernetes-manifesten op cloudbeveiligingsrisico's.",
       "standpoint": "Verankert NIS2- en DORA-conforme cloudbeveiliging direct aan de voorkant van het ontwikkelproces voordat infrastructuurwijzigingen worden uitgerold.",
-      "units": ["security", "cloud"],
-      "tags": ["cloud-security", "iac", "policy-as-code"],
+      "units": [
+        "security",
+        "cloud"
+      ],
+      "tags": [
+        "cloud-security",
+        "iac",
+        "policy-as-code"
+      ],
       "link": "https://www.checkov.io/"
     },
     {
@@ -114,8 +180,15 @@
       "moved": 0,
       "description": "Platform voor gecentraliseerd secrets-beheer, dynamische kortlevende credentials en encryptiediensten over meerdere clouds en datacenters.",
       "standpoint": "Zet dit gericht in voor complexe multi-cloud en hybride omgevingen waar dynamische secrets en platformonafhankelijkheid zwaarder wegen dan het gemak van een native cloud-keyvault.",
-      "units": ["security", "cloud"],
-      "tags": ["secrets-management", "identity", "cloud-security"],
+      "units": [
+        "security",
+        "cloud"
+      ],
+      "tags": [
+        "secrets-management",
+        "identity",
+        "cloud-security"
+      ],
       "link": "https://developer.hashicorp.com/vault/docs/about-vault/how-vault-works"
     },
     {
@@ -125,8 +198,15 @@
       "moved": 0,
       "description": "Scriptbaar framework binnen OWASP ZAP voor het geautomatiseerd en herhaalbaar uitvoeren van dynamische applicatiebeveiligingstests (DAST).",
       "standpoint": "Verken de inzet van geauthenticeerde API- en webscans in CI/CD als aanvulling op statische codeanalyse (SAST) en handmatige pentests.",
-      "units": ["security", "software"],
-      "tags": ["application-security", "dast", "devsecops"],
+      "units": [
+        "security",
+        "software"
+      ],
+      "tags": [
+        "application-security",
+        "dast",
+        "devsecops"
+      ],
       "link": "https://www.zaproxy.org/docs/automate/automation-framework/"
     },
     {
@@ -136,8 +216,16 @@
       "moved": 0,
       "description": "Tooling voor het cryptografisch ondertekenen, attesteren en verifiëren van container-images, SBOM's en andere build-artefacten.",
       "standpoint": "Belangrijke technische schakel onder ons Digital Trust Platform om bij deployment cryptografisch te bewijzen dat een container of AI-component ongewijzigd uit een vertrouwde buildstraat komt.",
-      "units": ["security", "cloud", "software"],
-      "tags": ["software-supply-chain", "artifact-signing", "devsecops"],
+      "units": [
+        "security",
+        "cloud",
+        "software"
+      ],
+      "tags": [
+        "software-supply-chain",
+        "artifact-signing",
+        "devsecops"
+      ],
       "link": "https://docs.sigstore.dev/quickstart/quickstart-cosign/"
     },
     {
@@ -147,8 +235,15 @@
       "moved": 0,
       "description": "Door CNCF gegradueerde runtime-securitytool die via eBPF verdacht gedrag en policy-overtredingen in Linux-hosts en Kubernetes-containers real-time detecteert.",
       "standpoint": "Interessante verkenning voor diepere runtime-detectie bij kritieke workloads en AI-agents; vereist wel zorgvuldige afstemming van regels om meldingsmoeheid te voorkomen.",
-      "units": ["security", "cloud"],
-      "tags": ["runtime-security", "detection", "kubernetes"],
+      "units": [
+        "security",
+        "cloud"
+      ],
+      "tags": [
+        "runtime-security",
+        "detection",
+        "kubernetes"
+      ],
       "link": "https://falco.org/docs/"
     },
     {
@@ -158,8 +253,17 @@
       "moved": 0,
       "description": "Universele, open-source policy-engine waarmee autorisatie- en compliance-regels als testbare code (Rego) los van de applicatie worden geëvalueerd.",
       "standpoint": "Sterke kandidaat voor zowel Kubernetes admission control als het centraal afdwingen van autorisatiebeleid (Policy) binnen onze Cognitive Architecture-pijler.",
-      "units": ["security", "cloud", "ai", "data"],
-      "tags": ["policy-as-code", "authorization", "cloud-security"],
+      "units": [
+        "security",
+        "cloud",
+        "ai",
+        "data"
+      ],
+      "tags": [
+        "policy-as-code",
+        "authorization",
+        "cloud-security"
+      ],
       "link": "https://www.openpolicyagent.org/docs"
     },
     {
@@ -169,8 +273,15 @@
       "moved": 0,
       "description": "Wachtwoordloze authenticatie op basis van FIDO2/WebAuthn met asymmetrische cryptografie gekoppeld aan het apparaat of de passwordmanager van de gebruiker.",
       "standpoint": "Onze standaardaanbeveling voor moderne gebruikersauthenticatie: elimineert phishing van inloggegevens en gelekte wachtwoorddatabases bij de wortel.",
-      "units": ["security", "software"],
-      "tags": ["identity", "passwordless", "phishing-resistant"],
+      "units": [
+        "security",
+        "software"
+      ],
+      "tags": [
+        "identity",
+        "passwordless",
+        "phishing-resistant"
+      ],
       "link": "https://www.w3.org/TR/webauthn-3/"
     },
     {
@@ -180,8 +291,15 @@
       "moved": 1,
       "description": "De moderne OAuth 2.0/2.1-autorisatieflow met Proof Key for Code Exchange (S256) ter bescherming tegen het onderscheppen en misbruiken van autorisatiecodes.",
       "standpoint": "Onze verplichte standaard voor alle interactieve web-, mobiele en desktop-integraties conform IETF RFC 9700, ter vervanging van verouderde Implicit- en Password-flows.",
-      "units": ["security", "software"],
-      "tags": ["identity", "oauth", "api-security"],
+      "units": [
+        "security",
+        "software"
+      ],
+      "tags": [
+        "identity",
+        "oauth",
+        "api-security"
+      ],
       "link": "https://www.rfc-editor.org/rfc/rfc9700.html#section-2.1.1"
     },
     {
@@ -191,8 +309,16 @@
       "moved": 1,
       "description": "Door OWASP ontwikkelde standaard voor een machineleesbare Software Bill of Materials die alle bibliotheken, versies en afhankelijkheden van software en ML-modellen vastlegt.",
       "standpoint": "Gepromoveerd naar Trial: vanaf december 2027 verplicht onder de EU Cyber Resilience Act en vandaag al een vast onderdeel van ketenverantwoordelijkheid onder NIS2.",
-      "units": ["security", "software", "cloud"],
-      "tags": ["software-supply-chain", "sbom", "vulnerability-management"],
+      "units": [
+        "security",
+        "software",
+        "cloud"
+      ],
+      "tags": [
+        "software-supply-chain",
+        "sbom",
+        "vulnerability-management"
+      ],
       "link": "https://cyclonedx.org/specification/overview/"
     },
     {
@@ -202,8 +328,16 @@
       "moved": 1,
       "description": "Raamwerk (Supply-chain Levels for Software Artifacts) voor het aantoonbaar en onveranderbaar vastleggen van waar, hoe en uit welke broncode een software-artefact is gebouwd.",
       "standpoint": "Gepromoveerd naar Trial: vormt samen met SBOM, data-lineage en agent-logging het technische bewijs onder onze Strategic Bet 2027 (het Digital Trust Platform / AI Chain of Custody).",
-      "units": ["security", "software", "cloud"],
-      "tags": ["software-supply-chain", "provenance", "devsecops"],
+      "units": [
+        "security",
+        "software",
+        "cloud"
+      ],
+      "tags": [
+        "software-supply-chain",
+        "provenance",
+        "devsecops"
+      ],
       "link": "https://slsa.dev/spec/v1.2/"
     },
     {
@@ -213,8 +347,16 @@
       "moved": 2,
       "description": "Het systematisch en geautomatiseerd aanvallen van LLM-toepassingen, RAG-pipelines en agent-koppelingen op onder meer indirecte prompt injection, data-exfiltratie en mandaatoverschrijding.",
       "standpoint": "AI introduceert aanvalsvlakken die klassieke pentests en SAST-scanners missen; wij maken AI-securitytests een vast onderdeel van elk traject richting Production AI.",
-      "units": ["security", "ai", "software"],
-      "tags": ["ai-security", "application-security", "devsecops"]
+      "units": [
+        "security",
+        "ai",
+        "software"
+      ],
+      "tags": [
+        "ai-security",
+        "application-security",
+        "devsecops"
+      ]
     },
     {
       "label": "Containment Governance voor AI Agents",
@@ -223,8 +365,15 @@
       "moved": 2,
       "description": "Architectuur- en beveiligingspatroon (AI TRiSM) dat autonome agents begrenst met een eigen least-privilege identiteit, onveranderbare actie-logging, menselijke goedkeuring en een directe kill switch.",
       "standpoint": "Zonder stevige remmen kun je met AI niet veilig snelheid maken: wij leveren geen agentic systemen op zonder dat de klant een ontsporende agent direct kan stopzetten en achteraf elk besluit kan bewijzen.",
-      "units": ["security", "ai"],
-      "tags": ["ai-security", "identity", "governance"]
+      "units": [
+        "security",
+        "ai"
+      ],
+      "tags": [
+        "ai-security",
+        "identity",
+        "governance"
+      ]
     },
     {
       "label": "OWASP ASVS 5.0",
@@ -233,8 +382,15 @@
       "moved": 0,
       "description": "Application Security Verification Standard met concrete, toetsbare beveiligingseisen voor het ontwerpen, bouwen en testen van moderne webapplicaties en API's.",
       "standpoint": "Waardevol referentiekader om security-by-design vanaf de eerste sprint te vertalen naar heldere acceptatiecriteria per risiconiveau.",
-      "units": ["security", "software"],
-      "tags": ["application-security", "verification", "secure-development"],
+      "units": [
+        "security",
+        "software"
+      ],
+      "tags": [
+        "application-security",
+        "verification",
+        "secure-development"
+      ],
       "link": "https://asvs.owasp.org/"
     },
     {
@@ -244,8 +400,15 @@
       "moved": 2,
       "description": "Het in kaart brengen van cryptografische afhankelijkheden (cryptographic agility) en het gefaseerd migreren naar kwantumbestendige NIST-algoritmen.",
       "standpoint": "Hoort in onze Verkennings-horizon: nu NIST vanaf 2030 klassieke RSA- en ECC-encryptie uitfaseert en 'harvest now, decrypt later' speelt bij data met lange geheimhoudingsplicht, helpen we klanten tijdig inventariseren.",
-      "units": ["security", "cloud", "software"],
-      "tags": ["cryptography", "compliance"]
+      "units": [
+        "security",
+        "cloud",
+        "software"
+      ],
+      "tags": [
+        "cryptography",
+        "compliance"
+      ]
     },
     {
       "label": "OAuth Implicit Grant",
@@ -254,8 +417,15 @@
       "moved": 0,
       "description": "Verouderde OAuth 2.0-flow waarbij access tokens direct in de browser-redirect-URL worden teruggegeven zonder tussenliggende code-uitwisseling.",
       "standpoint": "Niet gebruiken voor nieuwe applicaties wegens het risico op token-lekken via browsergeschiedenis en headers; kies altijd voor Authorization Code met PKCE.",
-      "units": ["security", "software"],
-      "tags": ["identity", "oauth", "legacy"],
+      "units": [
+        "security",
+        "software"
+      ],
+      "tags": [
+        "identity",
+        "oauth",
+        "legacy"
+      ],
       "link": "https://www.rfc-editor.org/rfc/rfc9700.html#section-2.1.2"
     },
     {
@@ -265,9 +435,42 @@
       "moved": 0,
       "description": "OAuth 2.0-flow waarbij de client-applicatie direct de gebruikersnaam en het wachtwoord van de eindgebruiker opvraagt en doorstuurt.",
       "standpoint": "Expliciet verboden in de actuele OAuth security-standaard (RFC 9700): doorbreekt single sign-on, MFA en passkeys en stelt klantwachtwoorden bloot aan de client.",
-      "units": ["security", "software"],
-      "tags": ["identity", "oauth", "legacy"],
+      "units": [
+        "security",
+        "software"
+      ],
+      "tags": [
+        "identity",
+        "oauth",
+        "legacy"
+      ],
       "link": "https://www.rfc-editor.org/rfc/rfc9700.html#section-2.4"
+    },
+    {
+      "label": "AWS IAM Agent and Workload Identity",
+      "quadrant": "Techniques",
+      "ring": "Assess",
+      "moved": 2,
+      "description": "AWS IAM Agent and Workload Identity geeft agents en andere non-human workloads een afzonderlijke identiteit, met kortlevende credentials en ondersteuning voor SPIFFE. Identiteiten kunnen volgens AWS in IAM-policies en CloudTrail worden gebruikt.",
+      "standpoint": "Dit is een specifieke marktimplementatie van identiteitsgebonden autorisatie en audit voor agents en workloads. Assess past zolang de functie in preview is en de toepasbaarheid buiten AWS nog moet worden beoordeeld; er is geen bewijs van FreshMinds- of klantgebruik.",
+      "units": [
+        "security",
+        "cloud",
+        "ai"
+      ]
+    },
+    {
+      "label": "AWS Continuum for Software Supply Chain",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "moved": 2,
+      "description": "AWS Continuum for Software Supply Chain controleert open-source packages en MCP-servers vóór installatie en kan onderdelen die als kwaadaardig zijn geïdentificeerd blokkeren. De dienst is bedoeld voor developer workstations, build pipelines en AI coding agents.",
+      "standpoint": "De combinatie van package- en MCP-servercontrole is een specifieke marktontwikkeling voor software-supply-chain security. Assess weerspiegelt de previewstatus en AWS-context, niet FreshMinds-ervaring of een brede aanbeveling.",
+      "units": [
+        "security",
+        "software",
+        "ai"
+      ]
     }
   ]
 }
