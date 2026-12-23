@@ -1,6 +1,6 @@
 {
   "title": "FreshMinds Cloud Tech Radar",
-  "date": "2026.10",
+  "date": "2026.12",
   "quadrants": [
     "Languages & Frameworks",
     "Platforms",
@@ -46,18 +46,18 @@
     },
     {
       "label": "Docker",
-      "quadrant": "Platforms",
-      "ring": "Adopt",
-      "moved": 0,
+      "quadrant": "Tools",
+      "ring": "Hold",
+      "moved": -1,
       "description": "De industriestandaard voor het bouwen, verpakken en uitwisselen van OCI-conforme container-images in CI/CD en cloudomgevingen.",
-      "standpoint": "Standaard voor alle container-workloads en build-pipelines; voor lokale ontwikkelwerkplekken bij grote organisaties adviseren we licentievrije alternatieven zoals Podman.",
+      "standpoint": "Niet kiezen voor nieuwe projecten: gebruik Podman als daemonless en rootless alternatief, zowel lokaal als in build-pipelines. OCI-conforme images blijven de standaard en bestaande Docker-omgevingen blijven we ondersteunen.",
       "units": ["cloud", "software", "data", "ai"]
     },
     {
       "label": "Backstage",
       "quadrant": "Platforms",
       "ring": "Trial",
-      "moved": 2,
+      "moved": 0,
       "description": "Open-source CNCF-framework (oorspronkelijk van Spotify) voor het bouwen van Internal Developer Portals met servicecatalogus, templates en TechDocs.",
       "standpoint": "Zet dit gericht in als etalage en startpunt voor Platform Engineering: slaagt alleen wanneer het portaal echte golden paths ontsluit die ontwikkelaars en AI-teams dagelijks tijd besparen.",
       "units": ["cloud", "software"]
@@ -73,11 +73,11 @@
     },
     {
       "label": "Cilium",
-      "quadrant": "Platforms",
-      "ring": "Assess",
-      "moved": 0,
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "moved": 1,
       "description": "Op eBPF gebaseerde netwerk-, observability- en beveiligingslaag voor Kubernetes-clusters met hoge performance en identiteitsgebaseerde netwerkpolicies.",
-      "standpoint": "Veelbelovende bouwsteen voor grootschalige Kubernetes-platformen en zero-trust netwerksegmentatie tussen microservices en AI-workloads.",
+      "standpoint": "Inzetten op Kubernetes-platformen waar netwerkperformance, eBPF-gebaseerde observability of zero-trust netwerksegmentatie tussen workloads belangrijk is.",
       "units": ["cloud", "security"]
     },
     {
@@ -111,7 +111,7 @@
       "label": "OpenTelemetry",
       "quadrant": "Tools",
       "ring": "Adopt",
-      "moved": 1,
+      "moved": 0,
       "description": "Door CNCF gegradueerd, vendor-neutraal instrumentatieframework voor het uniform genereren en versturen van traces, metrics en logs.",
       "standpoint": "Gepromoveerd naar Adopt: voorkomt lock-in op één monitoring-leverancier en vormt het uniforme fundament voor zowel klassieke applicaties als LLM- en agent-observability.",
       "units": ["cloud", "software", "ai"]
@@ -146,19 +146,19 @@
     {
       "label": "OpenTofu",
       "quadrant": "Tools",
-      "ring": "Trial",
-      "moved": 2,
+      "ring": "Adopt",
+      "moved": 1,
       "description": "Volledig open-source, onder de Linux Foundation ondergebrachte drop-in vervanger voor Terraform met extra functies zoals client-side state-encryptie.",
-      "standpoint": "Ons aanbevolen alternatief wanneer open-source governance, vermijden van BSL-licentierisico's en digitale soevereiniteit zwaar wegen in de cloudstrategie.",
+      "standpoint": "Onze voorkeur voor Infrastructure as Code in nieuwe projecten: open-source governance onder de Linux Foundation, geen BSL-licentierisico en drop-in compatibel met bestaande Terraform-code.",
       "units": ["cloud", "software"]
     },
     {
       "label": "Pulumi",
       "quadrant": "Tools",
-      "ring": "Trial",
-      "moved": 0,
+      "ring": "Assess",
+      "moved": -1,
       "description": "Infrastructure-as-Code platform waarmee cloudresources worden gedefinieerd in reguliere programmeertalen zoals TypeScript, Python en Go.",
-      "standpoint": "Sterke keuze wanneer softwareteams zelf infrastructuur beheren in hun eigen programmeertaal en met vertrouwde unit-testing frameworks.",
+      "standpoint": "Alleen overwegen wanneer softwareteams zelf infrastructuur beheren en dat in hun eigen programmeertaal willen doen; voor de meeste cloudprojecten kiezen we OpenTofu of Terraform.",
       "units": ["cloud", "software"]
     },
     {
@@ -191,10 +191,19 @@
     {
       "label": "HashiCorp Vault",
       "quadrant": "Tools",
-      "ring": "Trial",
-      "moved": 0,
+      "ring": "Hold",
+      "moved": -1,
       "description": "Platform voor centraal secrets-management, dynamische kortlevende credentials en encryptie-als-een-dienst voor hybride en multi-cloud omgevingen.",
-      "standpoint": "Waardevol in complexe multi-cloud en zero-trust architecturen; in single-cloud omgevingen wegen we altijd eerst beheerde alternatieven zoals Azure Key Vault af.",
+      "standpoint": "Niet kiezen voor nieuwe projecten: door de BSL-licentie is Vault niet langer open source, en het beveiligingsincident bij HashiCorp (december 2026) onderstreept het leveranciersrisico. Kies in single-cloud omgevingen een beheerde dienst zoals Azure Key Vault en verken OpenBao als open-source alternatief; bestaande Vault-omgevingen blijven we ondersteunen.",
+      "units": ["cloud", "security"]
+    },
+    {
+      "label": "OpenBao",
+      "quadrant": "Tools",
+      "ring": "Assess",
+      "moved": 2,
+      "description": "Open-source fork van HashiCorp Vault onder de Linux Foundation voor secrets-management, dynamische credentials en encryptie-als-een-dienst.",
+      "standpoint": "Onze voorkeursrichting voor platformonafhankelijk secrets-management met open-source governance; doe eerst praktijkervaring op via een proof-of-concept voordat we dit breed adviseren.",
       "units": ["cloud", "security"]
     },
     {
@@ -209,10 +218,10 @@
     {
       "label": "Datadog",
       "quadrant": "Tools",
-      "ring": "Assess",
-      "moved": 0,
+      "ring": "Adopt",
+      "moved": 1,
       "description": "Volledig beheerd SaaS-platform voor APM, infrastructuurmonitoring, loganalyse, security-monitoring en LLM-observability.",
-      "standpoint": "Biedt een zeer snelle time-to-value, maar vereist strikte FinOps-discipline en OpenTelemetry-ontkoppeling omdat de kosten bij groei van datavolumes sterk kunnen oplopen.",
+      "standpoint": "Onze standaard voor beheerde observability wanneer snelle time-to-value belangrijk is; borg wel FinOps-discipline en instrumenteer via OpenTelemetry, zodat kosten beheersbaar blijven en we niet vastzitten aan één leverancier.",
       "units": ["cloud", "software"]
     },
     {
@@ -246,7 +255,7 @@
       "label": "Platform Engineering (Platform as a Product)",
       "quadrant": "Techniques",
       "ring": "Trial",
-      "moved": 2,
+      "moved": 0,
       "description": "Het ontwerpen en doorontwikkelen van een intern ontwikkelplatform op basis van daadwerkelijke ontwikkelaarsbehoeften, self-service golden paths en meetbare adoptie.",
       "standpoint": "De meeste platformteams falen op adoptie, niet op techniek: wij benaderen het platform als een product met interne klanten en maken het direct geschikt voor zowel software- als AI-teams.",
       "units": ["cloud", "software", "security"]
@@ -273,7 +282,7 @@
       "label": "Cloud Exit-strategie & Portabiliteit",
       "quadrant": "Techniques",
       "ring": "Trial",
-      "moved": 2,
+      "moved": 0,
       "description": "Architectuurontwerp en migratieplanning gericht op het beheersbaar kunnen wisselen van cloudprovider of het terugbrengen van kritieke workloads naar Europese/soevereine omgevingen.",
       "standpoint": "Sinds het aangescherpte Rijkscloudbeleid (juli 2026), DORA en groeiende geopolitieke druk een concrete ontwerpeis die wij invullen met open standaarden en portabele bouwblokken.",
       "units": ["cloud", "security", "software"]
@@ -282,7 +291,7 @@
       "label": "Confidential Computing (Confidential AI)",
       "quadrant": "Techniques",
       "ring": "Assess",
-      "moved": 2,
+      "moved": 0,
       "description": "Beveiligingstechniek waarbij data en AI-modellen ook tijdens actieve verwerking in het geheugen hardwarematig versleuteld en geïsoleerd blijven (Trusted Execution Environments).",
       "standpoint": "Strategische kans op het snijvlak van Cloud, Security en AI: maakt het mogelijk om AI toe te passen op zeer gevoelige medische, financiële of overheidsdata zonder inzage door de cloudprovider.",
       "units": ["cloud", "security", "ai"]
@@ -291,10 +300,109 @@
       "label": "GreenOps & Capaciteitsbewuste Architectuur",
       "quadrant": "Techniques",
       "ring": "Assess",
-      "moved": 2,
+      "moved": 0,
       "description": "Het meewegen van energieverbruik, CO2-voetafdruk en regionale stroombeschikbaarheid bij het ontwerpen en schalen van cloud- en AI-architecturen.",
       "standpoint": "Door structurele netcongestie in Nederland en het hoge stroomverbruik van AI-workloads verschuift rekenkracht van een pure kostenvraag naar een strategische beschikbaarheidsvraag.",
       "units": ["cloud", "ai"]
+    },
+    {
+      "label": "Python",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Adopt",
+      "moved": 2,
+      "description": "Veelzijdige programmeertaal met volwassen SDK's voor alle grote cloudproviders en brede ondersteuning in serverless platformen.",
+      "standpoint": "Onze standaardkeuze voor cloudautomatisering, serverless functies en tooling zodra een script echte logica, tests of onderhoud vraagt.",
+      "units": ["cloud", "software", "ai", "data"]
+    },
+    {
+      "label": "HCL",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Adopt",
+      "moved": 2,
+      "description": "Declaratieve configuratietaal van HashiCorp waarin Terraform- en OpenTofu-configuraties worden geschreven.",
+      "standpoint": "Basisvaardigheid voor elke cloud-engineer: herbruikbare, geteste modules in HCL vormen de kern van onze Infrastructure as Code-aanpak en blijven bruikbaar in zowel Terraform als OpenTofu.",
+      "units": ["cloud", "software", "data"]
+    },
+    {
+      "label": "Go",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Trial",
+      "moved": 2,
+      "description": "Eenvoudige, snel compilerende programmeertaal waarin een groot deel van het cloud-native ecosysteem is geschreven, waaronder Kubernetes en Terraform.",
+      "standpoint": "Zet dit gericht in voor Kubernetes-operators, CLI-tools en Terraform-providers; voor algemene automatisering blijft Python onze eerste keuze.",
+      "units": ["cloud", "software"]
+    },
+    {
+      "label": "Bicep",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Trial",
+      "moved": 2,
+      "description": "Declaratieve Infrastructure-as-Code taal van Microsoft voor het uitrollen van Azure-resources.",
+      "standpoint": "Goede keuze voor klanten die volledig op Azure zitten; kies Terraform of OpenTofu zodra multi-cloud of portabiliteit een rol speelt.",
+      "units": ["cloud"]
+    },
+    {
+      "label": "Bash / PowerShell",
+      "quadrant": "Languages & Frameworks",
+      "ring": "Trial",
+      "moved": 2,
+      "description": "Shell-scripttalen voor het automatiseren van beheertaken en het verbinden van stappen in CI/CD-pipelines.",
+      "standpoint": "Prima als lijm voor korte, overzichtelijke scripts; stap over op Python zodra er echte logica, foutafhandeling of tests nodig zijn.",
+      "units": ["cloud", "software"]
+    },
+    {
+      "label": "Flux",
+      "quadrant": "Tools",
+      "ring": "Trial",
+      "moved": 2,
+      "description": "Door CNCF gegradueerde GitOps-toolkit die Kubernetes-clusters via afzonderlijke controllers continu synchroniseert met Git.",
+      "standpoint": "Volwaardig alternatief voor teams die een lichte, modulaire GitOps-aanpak zonder centrale UI zoeken; ArgoCD blijft onze standaard.",
+      "units": ["cloud", "software"]
+    },
+    {
+      "label": "Podman",
+      "quadrant": "Tools",
+      "ring": "Adopt",
+      "moved": 2,
+      "description": "Daemonless en rootless container-engine die grotendeels compatibel is met de Docker-CLI.",
+      "standpoint": "Ons aanbevolen alternatief voor Docker, zowel op ontwikkelwerkplekken als in build-pipelines, zonder daemon, zonder root-rechten en zonder Docker Desktop-licenties.",
+      "units": ["cloud", "software"]
+    },
+    {
+      "label": "Docker Desktop",
+      "quadrant": "Tools",
+      "ring": "Hold",
+      "moved": 2,
+      "description": "Commerciële desktopapplicatie voor het lokaal bouwen en draaien van containers op macOS, Windows en Linux.",
+      "standpoint": "Niet kiezen voor nieuwe werkplekken bij grotere organisaties vanwege de licentiekosten; gebruik Podman (eventueel met Podman Desktop).",
+      "units": ["cloud", "software"]
+    },
+    {
+      "label": "Azure DevOps",
+      "quadrant": "Tools",
+      "ring": "Hold",
+      "moved": 2,
+      "description": "ALM- en CI/CD-suite van Microsoft voor repositories, pipelines en backlogbeheer.",
+      "standpoint": "Kies voor nieuwe projecten GitHub en GitHub Actions, waar Microsoft zijn innovatie in toenemende mate op richt; bestaande klantomgevingen op Azure DevOps blijven we ondersteunen.",
+      "units": ["cloud", "software"]
+    },
+    {
+      "label": "ELK-stack",
+      "quadrant": "Tools",
+      "ring": "Hold",
+      "moved": 2,
+      "description": "Combinatie van Elasticsearch, Logstash en Kibana voor het verzamelen, doorzoeken en visualiseren van logs.",
+      "standpoint": "Voor nieuwe cloud-native omgevingen kiezen we Grafana met Loki voor logs, naast Prometheus voor metrics; bestaande ELK-omgevingen blijven we ondersteunen.",
+      "units": ["cloud", "software"]
+    },
+    {
+      "label": "ClickOps",
+      "quadrant": "Techniques",
+      "ring": "Hold",
+      "moved": 2,
+      "description": "Het handmatig aanmaken en wijzigen van cloudresources via de webportal of console van de cloudprovider.",
+      "standpoint": "Niet gebruiken voor beheerde omgevingen: wijzigingen zijn niet reviewbaar of reproduceerbaar en veroorzaken drift. Alleen acceptabel voor inzien, sandboxes en noodtoegang (break-glass), waarna de wijziging in code wordt vastgelegd.",
+      "units": ["cloud", "software", "security"]
     }
   ]
 }
